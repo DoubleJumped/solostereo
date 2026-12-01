@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "url": "https://github.com/DoubleJumped/solostereo/releases/download/archive-2026-11/archive-8cd708af52b1854e9bf8b084f39c009c9ab5ae62cad1e81ae66c0e1b22b1aa2f.db.gz",
-  "sha256": "8cd708af52b1854e9bf8b084f39c009c9ab5ae62cad1e81ae66c0e1b22b1aa2f",
-  "eventCount": 215085,
-  "latestPlayedAt": "2026-11-30T17:56:52.716Z",
-  "generatedAt": "2026-11-30T18:45:10.688Z"
+  "url": "https://github.com/DoubleJumped/solostereo/releases/download/archive-2026-12/archive-8cb92145e5fcd63819429e21b218193f949efdc57da5f0894e7ebe023aaf3cd9.db.gz",
+  "sha256": "8cb92145e5fcd63819429e21b218193f949efdc57da5f0894e7ebe023aaf3cd9",
+  "eventCount": 215123,
+  "latestPlayedAt": "2026-12-01T00:11:17.855Z",
+  "generatedAt": "2026-12-01T02:45:12.239Z"
 }
